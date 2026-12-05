@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>图 2｜词长分布：这篇百科的用词习惯</title>
+<script src="echarts.min.js"></script>
+<style>
+  html,body{margin:0;padding:0;background:#fff;font-family:"Microsoft YaHei","Segoe UI",sans-serif;}
+  #hd{padding:20px 28px 0 28px;}
+  #hd h2{margin:0;font-size:21px;color:#0e3b45;font-weight:600;letter-spacing:.5px;}
+  #hd p{margin:7px 0 0;font-size:12.5px;color:#7b8d92;}
+  #main{width:1200px;height:600px;margin-top:6px;}
+</style></head>
+<body>
+<div id="hd"><h2>图 2｜词长分布：这篇百科的用词习惯</h2><p>横轴=词长（2–6 字）｜柱=该长度的词型数，橙线=累计占比（右轴）｜2 字词占一半以上，说明虚词与常用双字词打底</p></div>
+<div id="main"></div>
+<script>
+var chart = echarts.init(document.getElementById('main'), null, {renderer:'canvas'});
+var option = {"grid": {"left": 66, "right": 76, "top": 52, "bottom": 40}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}}, "legend": {"data": ["词型数", "累计占比"], "right": 20, "top": 4, "textStyle": {"color": "#5b6d72", "fontSize": 12}, "itemWidth": 14, "itemHeight": 9}, "xAxis": {"type": "category", "data": ["2 字", "3 字", "4 字", "5 字", "6 字"], "axisTick": {"show": false}, "axisLine": {"lineStyle": {"color": "#c8d6d8"}}, "axisLabel": {"color": "#0e3b45", "fontSize": 12}}, "yAxis": [{"type": "value", "name": "词型数", "nameTextStyle": {"color": "#7b8d92"}, "splitLine": {"lineStyle": {"color": "#eef3f3"}}, "axisLabel": {"color": "#7b8d92", "fontSize": 11}}, {"type": "value", "name": "累计占比 %", "max": 100, "nameTextStyle": {"color": "#c2703d"}, "splitLine": {"show": false}, "axisLabel": {"color": "#c2703d", "fontSize": 11, "formatter": "{value}%"}}], "series": [{"name": "词型数", "type": "bar", "data": [33, 11, 10, 8, 2], "barWidth": "46%", "itemStyle": {"borderRadius": [5, 5, 0, 0], "color": {"type": "linear", "x": 0, "y": 0, "x2": 0, "y2": 1, "colorStops": [{"offset": 0, "color": "#3d8f9b"}, {"offset": 1, "color": "#c8dcdb"}]}}, "label": {"show": true, "position": "top", "color": "#0e3b45", "fontWeight": "bold", "formatter": "{c}"}}, {"name": "累计占比", "type": "line", "yAxisIndex": 1, "data": [51.6, 68.8, 84.4, 96.9, 100.0], "smooth": true, "symbol": "circle", "symbolSize": 7, "lineStyle": {"width": 2, "color": "#c2703d"}, "itemStyle": {"color": "#c2703d"}, "label": {"show": true, "position": "bottom", "color": "#c2703d", "fontSize": 10, "formatter": "{c}%"}}]};
+option.animation = false;
+option.backgroundColor = '#ffffff';
+chart.setOption(option);
+</script>
+</body></html>

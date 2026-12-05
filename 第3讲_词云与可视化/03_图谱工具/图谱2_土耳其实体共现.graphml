@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="cooc" attr.type="long" />
+  <key id="d2" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d1" for="node" attr.name="freq" attr.type="long" />
+  <key id="d0" for="node" attr.name="category" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="土耳其">
+      <data key="d0">国家</data>
+      <data key="d1">12</data>
+    </node>
+    <node id="土耳其共和国">
+      <data key="d0">政体</data>
+      <data key="d1">2</data>
+    </node>
+    <node id="奥斯曼帝国">
+      <data key="d0">历史政权</data>
+      <data key="d1">3</data>
+    </node>
+    <node id="苏莱曼一世">
+      <data key="d0">历史人物</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="穆罕默德二世">
+      <data key="d0">历史人物</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="拜占庭帝国">
+      <data key="d0">历史政权</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="君士坦丁堡">
+      <data key="d0">历史地名</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="黑海">
+      <data key="d0">海域</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="地中海">
+      <data key="d0">海域</data>
+      <data key="d1">2</data>
+    </node>
+    <node id="叙利亚">
+      <data key="d0">邻国</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="欧盟">
+      <data key="d0">国际组织</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="北约">
+      <data key="d0">国际组织</data>
+      <data key="d1">1</data>
+    </node>
+    <edge source="土耳其" target="土耳其共和国">
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </edge>
+    <edge source="土耳其" target="奥斯曼帝国">
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </edge>
+    <edge source="土耳其" target="黑海">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其" target="地中海">
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </edge>
+    <edge source="土耳其" target="叙利亚">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其" target="欧盟">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其" target="北约">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其共和国" target="黑海">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其共和国" target="地中海">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="土耳其共和国" target="叙利亚">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="奥斯曼帝国" target="地中海">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="苏莱曼一世" target="穆罕默德二世">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="苏莱曼一世" target="拜占庭帝国">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="苏莱曼一世" target="君士坦丁堡">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="穆罕默德二世" target="拜占庭帝国">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="穆罕默德二世" target="君士坦丁堡">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="拜占庭帝国" target="君士坦丁堡">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="黑海" target="地中海">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="黑海" target="叙利亚">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="地中海" target="叙利亚">
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </edge>
+  </graph>
+</graphml>

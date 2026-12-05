@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>图 4｜段落 × 高频词热力图：词都长在哪个段落</title>
+<script src="echarts.min.js"></script>
+<style>
+  html,body{margin:0;padding:0;background:#fff;font-family:"Microsoft YaHei","Segoe UI",sans-serif;}
+  #hd{padding:20px 28px 0 28px;}
+  #hd h2{margin:0;font-size:21px;color:#0e3b45;font-weight:600;letter-spacing:.5px;}
+  #hd p{margin:7px 0 0;font-size:12.5px;color:#7b8d92;}
+  #main{width:1200px;height:600px;margin-top:6px;}
+</style></head>
+<body>
+<div id="hd"><h2>图 4｜段落 × 高频词热力图：词都长在哪个段落</h2><p>列=全局 Top10 词，行=4 个段落（自下而上第 1→4 段）｜色深=该词在本段出现次数，空白格=0 次</p></div>
+<div id="main"></div>
+<script>
+var chart = echarts.init(document.getElementById('main'), null, {renderer:'canvas'});
+var option = {"grid": {"left": 112, "right": 96, "top": 46, "bottom": 84}, "tooltip": {"formatter": function(p){var x=["土耳其", "奥斯曼帝国", "欧洲", "文化", "土耳其共和国", "欧亚", "地中海", "政治", "土耳其语", "黑海"],y=["第4段·国际", "第3段·政体", "第2段·历史", "第1段·地理"];return y[p.value[1]]+' · '+x[p.value[0]]+'<br/>出现次数：'+p.value[2]+' 次';}}, "xAxis": {"type": "category", "data": ["土耳其", "奥斯曼帝国", "欧洲", "文化", "土耳其共和国", "欧亚", "地中海", "政治", "土耳其语", "黑海"], "splitArea": {"show": false}, "axisLabel": {"color": "#0e3b45", "fontSize": 11.5, "rotate": 26}, "axisLine": {"lineStyle": {"color": "#c8d6d8"}}, "axisTick": {"show": false}}, "yAxis": {"type": "category", "data": ["第4段·国际", "第3段·政体", "第2段·历史", "第1段·地理"], "axisLabel": {"color": "#0e3b45", "fontSize": 12}, "axisLine": {"lineStyle": {"color": "#c8d6d8"}}, "axisTick": {"show": false}}, "visualMap": {"min": 0, "max": 3, "calculable": true, "orient": "vertical", "right": 14, "top": "center", "itemHeight": 150, "text": ["多", "少"], "textStyle": {"color": "#5b6d72", "fontSize": 11}, "inRange": {"color": ["#ffffff", "#dcebea", "#8dc0c7", "#3d8f9b", "#0e5a66", "#0e3b45"]}}, "series": [{"type": "heatmap", "data": [[0, 3, 2], [1, 3, 0], [2, 3, 0], [3, 3, 0], [4, 3, 1], [5, 3, 2], [6, 3, 1], [7, 3, 1], [8, 3, 1], [9, 3, 1], [0, 2, 2], [1, 2, 3], [2, 2, 1], [3, 2, 2], [4, 2, 1], [5, 2, 0], [6, 2, 1], [7, 2, 0], [8, 2, 0], [9, 2, 0], [0, 1, 3], [1, 1, 0], [2, 1, 2], [3, 1, 1], [4, 1, 0], [5, 1, 0], [6, 1, 0], [7, 1, 1], [8, 1, 0], [9, 1, 0], [0, 0, 1], [1, 0, 0], [2, 0, 0], [3, 0, 0], [4, 0, 0], [5, 0, 0], [6, 0, 0], [7, 0, 0], [8, 0, 0], [9, 0, 0]], "label": {"show": true, "color": "#12333a", "fontSize": 12, "formatter": function(p){return p.value[2] ? p.value[2] : '';}}, "itemStyle": {"borderColor": "#ffffff", "borderWidth": 2}, "emphasis": {"itemStyle": {"shadowBlur": 6, "shadowColor": "rgba(0,0,0,.25)"}}}]};
+option.animation = false;
+option.backgroundColor = '#ffffff';
+chart.setOption(option);
+</script>
+</body></html>

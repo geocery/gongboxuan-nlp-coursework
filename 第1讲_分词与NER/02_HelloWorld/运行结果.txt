@@ -1,0 +1,4 @@
+命令：python hello_world.py
+
+Hello World. Hello 龚博轩
+今天的日期是 2026-12-05，我用的解释器版本是 Python 3.14.6。

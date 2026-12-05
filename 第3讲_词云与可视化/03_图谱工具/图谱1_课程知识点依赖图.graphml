@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="desc" attr.type="string" />
+  <key id="d0" for="node" attr.name="layer" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="语料与文本预处理">
+      <data key="d0">基础层</data>
+      <data key="d1">收集语料、清洗、编码/分句</data>
+    </node>
+    <node id="中文分词">
+      <data key="d0">词法层</data>
+      <data key="d1">把连续汉字串切成词</data>
+    </node>
+    <node id="词性标注">
+      <data key="d0">词法层</data>
+      <data key="d1">给每个词标名词/动词等</data>
+    </node>
+    <node id="命名实体识别">
+      <data key="d0">词法层</data>
+      <data key="d1">识别人名/地名/机构名</data>
+    </node>
+    <node id="停用词过滤">
+      <data key="d0">词法层</data>
+      <data key="d1">去掉高频虚词</data>
+    </node>
+    <node id="依存句法分析">
+      <data key="d0">句法层</data>
+      <data key="d1">找主谓宾等句法依存</data>
+    </node>
+    <node id="成分句法分析">
+      <data key="d0">句法层</data>
+      <data key="d1">短语结构树</data>
+    </node>
+    <node id="词向量表示">
+      <data key="d0">语义层</data>
+      <data key="d1">把词映射成稠密向量</data>
+    </node>
+    <node id="语义角色标注">
+      <data key="d0">语义层</data>
+      <data key="d1">谁对谁做了什么</data>
+    </node>
+    <node id="指代消解">
+      <data key="d0">语义层</data>
+      <data key="d1">他/它指谁</data>
+    </node>
+    <node id="文本相似度">
+      <data key="d0">语义层</data>
+      <data key="d1">比较两段文本的语义距离</data>
+    </node>
+    <node id="关键词提取">
+      <data key="d0">应用层</data>
+      <data key="d1">TF-IDF / TextRank</data>
+    </node>
+    <node id="文本分类">
+      <data key="d0">应用层</data>
+      <data key="d1">按类别给文本打标签</data>
+    </node>
+    <node id="情感分析">
+      <data key="d0">应用层</data>
+      <data key="d1">判断正负情感与强度</data>
+    </node>
+    <node id="自动摘要">
+      <data key="d0">应用层</data>
+      <data key="d1">压缩出核心句子</data>
+    </node>
+    <node id="信息抽取与知识图谱">
+      <data key="d0">应用层</data>
+      <data key="d1">抽实体关系建图</data>
+    </node>
+    <node id="词云与可视化">
+      <data key="d0">应用层</data>
+      <data key="d1">用视觉编码呈现词频</data>
+    </node>
+    <node id="问答系统">
+      <data key="d0">应用层</data>
+      <data key="d1">检索+理解后回答</data>
+    </node>
+    <edge source="语料与文本预处理" target="中文分词">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="中文分词" target="词性标注">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="中文分词" target="命名实体识别">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="中文分词" target="停用词过滤">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="中文分词" target="依存句法分析">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="中文分词" target="成分句法分析">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词性标注" target="命名实体识别">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词性标注" target="依存句法分析">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="命名实体识别" target="信息抽取与知识图谱">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="命名实体识别" target="问答系统">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="停用词过滤" target="关键词提取">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="停用词过滤" target="词云与可视化">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="依存句法分析" target="语义角色标注">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="依存句法分析" target="指代消解">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="依存句法分析" target="信息抽取与知识图谱">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="成分句法分析" target="依存句法分析">
+      <data key="d2">互证</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词向量表示" target="文本分类">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词向量表示" target="情感分析">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词向量表示" target="文本相似度">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词向量表示" target="问答系统">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="词向量表示" target="自动摘要">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="语义角色标注" target="信息抽取与知识图谱">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="指代消解" target="信息抽取与知识图谱">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="文本相似度" target="自动摘要">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="关键词提取" target="词云与可视化">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="关键词提取" target="自动摘要">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="文本分类" target="情感分析">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="自动摘要" target="问答系统">
+      <data key="d2">支撑</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="信息抽取与知识图谱" target="问答系统">
+      <data key="d2">前置</data>
+      <data key="d3">1</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>图 1｜高频词 Top15：谁被反复提及</title>
+<script src="echarts.min.js"></script>
+<style>
+  html,body{margin:0;padding:0;background:#fff;font-family:"Microsoft YaHei","Segoe UI",sans-serif;}
+  #hd{padding:20px 28px 0 28px;}
+  #hd h2{margin:0;font-size:21px;color:#0e3b45;font-weight:600;letter-spacing:.5px;}
+  #hd p{margin:7px 0 0;font-size:12.5px;color:#7b8d92;}
+  #main{width:1200px;height:600px;margin-top:6px;}
+</style></head>
+<body>
+<div id="hd"><h2>图 1｜高频词 Top15：谁被反复提及</h2><p>素材：《土耳其-百科》643 字｜jieba 分词 + 80 词停用词表｜条形长度=词频（次），条尾数字是真实次数</p></div>
+<div id="main"></div>
+<script>
+var chart = echarts.init(document.getElementById('main'), null, {renderer:'canvas'});
+var option = {"grid": {"left": 92, "right": 76, "top": 34, "bottom": 34}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}, "formatter": "{b}<br/>词频：{c} 次"}, "xAxis": {"type": "value", "max": 9, "splitLine": {"lineStyle": {"color": "#eef3f3"}}, "axisLabel": {"color": "#7b8d92", "fontSize": 11}, "name": "词频（次）", "nameTextStyle": {"color": "#7b8d92", "fontSize": 11}}, "yAxis": {"type": "category", "data": ["保加利亚", "希腊", "爱琴海", "伊拉克", "叙利亚", "黑海", "土耳其语", "政治", "地中海", "欧亚", "土耳其共和国", "文化", "欧洲", "奥斯曼帝国", "土耳其"], "axisTick": {"show": false}, "axisLine": {"lineStyle": {"color": "#c8d6d8"}}, "axisLabel": {"color": "#0e3b45", "fontSize": 13}}, "series": [{"type": "bar", "data": [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 8], "barWidth": "62%", "showBackground": true, "backgroundStyle": {"color": "#f2f7f7", "borderRadius": [0, 4, 4, 0]}, "itemStyle": {"borderRadius": [0, 5, 5, 0], "color": {"type": "linear", "x": 0, "y": 0, "x2": 1, "y2": 0, "colorStops": [{"offset": 0, "color": "#0e5a66"}, {"offset": 1, "color": "#8dc0c7"}]}}, "label": {"show": true, "position": "right", "color": "#0e3b45", "fontWeight": "bold", "fontSize": 13, "formatter": "{c}"}}]};
+option.animation = false;
+option.backgroundColor = '#ffffff';
+chart.setOption(option);
+</script>
+</body></html>
