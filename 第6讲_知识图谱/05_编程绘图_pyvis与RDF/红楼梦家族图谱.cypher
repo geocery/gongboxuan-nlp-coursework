@@ -1,0 +1,12 @@
+MERGE (a:人物 {name:"贾母"}) MERGE (b:人物 {name:"贾赦"}) MERGE (a)-[:母子]->(b);
+MERGE (a:人物 {name:"贾母"}) MERGE (b:人物 {name:"贾政"}) MERGE (a)-[:母子]->(b);
+MERGE (a:人物 {name:"贾政"}) MERGE (b:人物 {name:"贾宝玉"}) MERGE (a)-[:父子]->(b);
+MERGE (a:人物 {name:"贾赦"}) MERGE (b:人物 {name:"贾琏"}) MERGE (a)-[:父子]->(b);
+MERGE (a:人物 {name:"贾琏"}) MERGE (b:人物 {name:"王熙凤"}) MERGE (a)-[:夫妻]->(b);
+MERGE (a:人物 {name:"贾政"}) MERGE (b:人物 {name:"贾探春"}) MERGE (a)-[:父女]->(b);
+MERGE (a:人物 {name:"贾敬"}) MERGE (b:人物 {name:"贾珍"}) MERGE (a)-[:父子]->(b);
+MERGE (a:人物 {name:"贾珍"}) MERGE (b:人物 {name:"贾蓉"}) MERGE (a)-[:父子]->(b);
+MERGE (a:人物 {name:"贾蓉"}) MERGE (b:人物 {name:"秦可卿"}) MERGE (a)-[:夫妻]->(b);
+MERGE (a:人物 {name:"贾母"}) MERGE (b:人物 {name:"林黛玉"}) MERGE (a)-[:外祖母]->(b);
+MERGE (a:人物 {name:"王熙凤"}) MERGE (b:人物 {name:"秦可卿"}) MERGE (a)-[:姑侄]->(b);
+MERGE (a:人物 {name:"贾政"}) MERGE (b:人物 {name:"薛宝钗"}) MERGE (a)-[:姨父]->(b);
